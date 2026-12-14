@@ -40,4 +40,4 @@ More detail is available in the `docs` folder.
 
 **Team name:** Nadi Code
 
-- Dayel (`Ultracys`) - Product Owner, Developer, Tester, and QA Engineer
+- Hamad Al Dayel (`Ultracys`) - Product Owner, Developer, Tester, and QA Engineer
